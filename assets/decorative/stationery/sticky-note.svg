@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<title>Nota adhesiva LennDraws</title>
+<path d="M48 42 Q248 35 465 48 L461 359 356 466 Q199 473 45 461 Q39 245 48 42Z" fill="#252333" opacity=".12" transform="translate(5 9)"/>
+<path d="M42 35 Q249 31 468 43 L461 351 351 458 Q203 465 39 454 Q34 250 42 35Z" fill="#FFDA8B" stroke="#252333" stroke-width="5" stroke-linejoin="round"/>
+<path d="M45 39 Q250 35 464 46 L463 93 Q248 83 43 89Z" fill="#FFB45C" opacity=".48"/>
+<path d="M351 458 Q367 410 361 357 Q410 365 461 351Z" fill="#FFB45C" stroke="#252333" stroke-width="4" stroke-linejoin="round"/>
+<path d="M351 458 Q370 418 361 357" fill="none" stroke="#FFF5E8" stroke-width="3" opacity=".65"/>
+</svg>

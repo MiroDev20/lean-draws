@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="64" viewBox="0 0 256 64" role="img" aria-labelledby="title">
+  <title id="title">Subrayado irregular</title>
+  <g fill="none" stroke="#252333" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 37 C51 24 89 22 129 23 Q189 20 244 27 C206 29 170 31 130 35 Q68 39 23 48" stroke-width="6"/>
+  </g>
+</svg>

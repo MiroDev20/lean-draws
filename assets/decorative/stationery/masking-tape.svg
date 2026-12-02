@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="128" viewBox="0 0 512 128">
+<title>Cinta adhesiva LennDraws</title>
+<defs><clipPath id="tape"><path d="M17 17 Q252 13 496 19 L485 31 499 42 486 54 499 65 485 77 497 89 484 101 496 111 Q253 116 16 110 L27 98 13 86 27 75 14 63 28 50 14 39 27 28Z"/></clipPath><pattern id="fibers" width="28" height="17" patternUnits="userSpaceOnUse"><path d="M2 3h12m4 8h8M0 15h7" stroke="#FFF5E8" stroke-width="1.5" stroke-linecap="round" opacity=".22"/></pattern></defs>
+<g clip-path="url(#tape)"><rect width="512" height="128" fill="#A98BFA" opacity=".68"/><rect width="512" height="128" fill="url(#fibers)"/><path d="M0 18 Q252 12 512 19 M0 110 Q253 118 512 111" fill="none" stroke="#7959C0" stroke-width="4" opacity=".28"/></g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+<title>Hoja de cuaderno LennDraws</title>
+<defs><path id="page" d="M35 25 Q310 19 565 28 L570 767 Q308 778 31 766 Q27 396 35 25Z"/><clipPath id="page-clip"><use href="#page"/></clipPath><pattern id="ruled" width="600" height="34" patternUnits="userSpaceOnUse"><path d="M0 33H600" stroke="#A98BFA" stroke-width="1.5" opacity=".38"/></pattern><mask id="holes"><rect width="600" height="800" fill="white"/>
+<circle cx="48" cy="67" r="7" fill="black"/>
+<circle cx="48" cy="111" r="7" fill="black"/>
+<circle cx="48" cy="155" r="7" fill="black"/>
+<circle cx="48" cy="199" r="7" fill="black"/>
+<circle cx="48" cy="243" r="7" fill="black"/>
+<circle cx="48" cy="287" r="7" fill="black"/>
+<circle cx="48" cy="331" r="7" fill="black"/>
+<circle cx="48" cy="375" r="7" fill="black"/>
+<circle cx="48" cy="419" r="7" fill="black"/>
+<circle cx="48" cy="463" r="7" fill="black"/>
+<circle cx="48" cy="507" r="7" fill="black"/>
+<circle cx="48" cy="551" r="7" fill="black"/>
+<circle cx="48" cy="595" r="7" fill="black"/>
+<circle cx="48" cy="639" r="7" fill="black"/>
+<circle cx="48" cy="683" r="7" fill="black"/>
+<circle cx="48" cy="727" r="7" fill="black"/>
+</mask></defs>
+<g mask="url(#holes)"><use href="#page" fill="#252333" opacity=".11" transform="translate(4 6)"/><use href="#page" fill="#FFF5E8" stroke="#D9C6B6" stroke-width="2"/>
+<g clip-path="url(#page-clip)"><rect x="72" y="75" width="480" height="680" fill="url(#ruled)"/><path d="M103 48V750" stroke="#FFB45C" stroke-width="2" opacity=".75"/><path d="M72 75H550" stroke="#A98BFA" stroke-width="1.5" opacity=".38"/></g></g>
+</svg>

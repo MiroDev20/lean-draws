@@ -1,0 +1,56 @@
+{
+    "links": [
+        {
+            "name": "Instagram",
+            "handle": "@lenndraws",
+            "description": "Ilustraciones, carruseles y bocetos",
+            "icon": "instagram-color.svg",
+            "sticker": "lenn-sticker-instagram.png"
+        },
+        {
+            "name": "TikTok",
+            "handle": "@lenn.dibuja",
+            "description": "Animaciones breves y humor",
+            "icon": "tiktok-color.svg",
+            "sticker": "lenn-sticker-tiktok.png"
+        },
+        {
+            "name": "YouTube",
+            "handle": "LennDraws Studio",
+            "description": "Speedpaints y procesos creativos",
+            "icon": "youtube-color.svg",
+            "sticker": "lenn-sticker-youtube.png"
+        },
+        {
+            "name": "Cara",
+            "handle": "LennDraws",
+            "description": "Galería y proyectos personales",
+            "icon": "cara-logo.svg",
+            "sticker": "lenn-sticker-cara.png"
+        },
+        {
+            "name": "Discord",
+            "handle": "El Rincón de Lenn",
+            "description": "Comunidad y retos creativos",
+            "icon": "discord-icon-svgrepo-com.svg",
+            "sticker": "lenn-sticker-discord.png"
+        },
+        {
+            "name": "Ko-fi",
+            "handle": "LennDraws",
+            "description": "Apoyo voluntario y contenido adicional",
+            "icon": "kofi_symbol.svg",
+            "sticker": "lenn-sticker-ko-fi.png"
+        },
+        {
+            "name": "Contacto y propuestas",
+            "href": "#contact",
+            "sticker": "lenn-sticker-contact.png"
+        },
+        {
+            "name": "Explorar obras",
+            "href": "#gallery",
+            "sticker": "lenn-sticker-gallery.png"
+        }
+    ]
+}

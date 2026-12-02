@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="128" viewBox="0 0 96 128" role="img" aria-labelledby="title">
+  <title id="title">Signo de exclamación</title>
+  <g fill="none" stroke="#252333" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M43 15 Q50 10 56 16 Q60 21 57 36 L51 78 Q50 84 45 82 Q41 81 41 74 L39 31 Q38 19 43 15Z"/><path d="M47 101 C40 101 39 112 46 115 C54 118 59 106 51 102Z" fill="#252333" stroke="none"/>
+  </g>
+</svg>

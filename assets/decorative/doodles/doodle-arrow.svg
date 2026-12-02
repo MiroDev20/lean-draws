@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="128" viewBox="0 0 192 128" role="img" aria-labelledby="title">
+  <title id="title">Flecha curva</title>
+  <g fill="none" stroke="#252333" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M15 105 C24 56 62 22 111 25 C137 26 157 39 174 60 M143 58 Q158 60 174 60 Q171 44 166 29"/>
+  </g>
+</svg>

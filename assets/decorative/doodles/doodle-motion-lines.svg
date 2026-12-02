@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="128" viewBox="0 0 192 128" role="img" aria-labelledby="title">
+  <title id="title">Líneas de movimiento</title>
+  <g fill="none" stroke="#252333" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M19 31 Q75 24 161 26 M40 63 Q96 56 177 59 M15 96 Q67 91 132 94"/>
+  </g>
+</svg>

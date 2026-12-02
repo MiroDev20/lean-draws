@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Estrella dibujada a mano</title>
+  <g fill="none" stroke="#252333" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M63 15 Q67 11 70 20 L81 45 110 48 Q117 49 111 55 L89 75 97 104 Q99 111 92 108 L65 91 39 109 Q32 113 34 105 L42 76 17 56 Q10 49 20 48 L48 44 Z"/>
+  </g>
+</svg>

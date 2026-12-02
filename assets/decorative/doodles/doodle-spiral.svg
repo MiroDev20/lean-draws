@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Espiral</title>
+  <g fill="none" stroke="#252333" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M66 68 C75 76 89 66 86 54 C82 35 54 34 44 51 C30 75 53 97 77 94 C107 91 116 60 101 36 C84 9 45 8 24 32 C12 46 12 69 22 88"/>
+  </g>
+</svg>

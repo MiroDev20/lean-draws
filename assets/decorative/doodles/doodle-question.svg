@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="128" viewBox="0 0 96 128" role="img" aria-labelledby="title">
+  <title id="title">Signo de interrogación</title>
+  <g fill="none" stroke="#252333" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 38 C20 23 33 13 49 15 C67 15 79 25 77 41 C75 54 61 59 53 66 Q46 73 46 82"/><path d="M46 101 C39 101 38 112 45 115 C53 118 58 106 50 102Z" fill="#252333" stroke="none"/>
+  </g>
+</svg>
