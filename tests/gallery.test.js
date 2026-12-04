@@ -70,3 +70,36 @@ test('opens the artwork viewer with the card caption and restores focus', () => 
     assert.equal(content.children.length, 0);
     assert.equal(link.focused, true);
 });
+
+test('announces gallery counts in English for all and filtered artwork', () => {
+    const buttons = ['all', 'characters'].map((category) => ({
+        dataset: { galleryFilter: category },
+        setAttribute() {},
+        addEventListener(type, handler) { this.click = handler; }
+    }));
+    const items = [
+        { dataset: { category: 'characters' } },
+        { dataset: { category: 'humor' } }
+    ];
+    const status = {};
+    const filters = {};
+    const gallery = {
+        querySelector(selector) {
+            return selector === '[data-gallery-filters]' ? filters : status;
+        },
+        querySelectorAll(selector) {
+            return selector === '[data-gallery-filter]' ? buttons : items;
+        }
+    };
+    const document = {
+        querySelector(selector) { return selector === '[data-gallery]' ? gallery : null; },
+        querySelectorAll() { return []; }
+    };
+
+    vm.runInNewContext(script, { document });
+    assert.equal(status.textContent, 'Showing 2 artworks.');
+    buttons[1].click();
+    assert.equal(status.textContent, 'Showing 1 artwork.');
+    assert.equal(items[0].hidden, false);
+    assert.equal(items[1].hidden, true);
+});

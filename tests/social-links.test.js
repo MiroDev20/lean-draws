@@ -74,7 +74,9 @@ test('preserves the fallback and reports failures or invalid destinations', asyn
         async () => ({ ok: false, status: 404 }),
         async () => ({ ok: true, json: async () => ({ links: [{ name: 'External', href: 'https://example.com' }] }) }),
         async () => ({ ok: true, json: async () => ({ links: [{ name: 'Invalid', icon: '../invalid.svg' }] }) }),
-        async () => ({ ok: true, json: async () => ({ links: [{ name: 'Invalid', href: '#contact', sticker: '../invalid.png' }] }) })
+        async () => ({ ok: true, json: async () => ({ links: [{ name: 'Invalid', href: '#contact', sticker: '../invalid.png' }] }) }),
+        async () => ({ ok: true, json: async () => ({ links: [{ name: 'Invalid', href: '#contact', icon: '../invalid.svg' }] }) }),
+        async () => ({ ok: true, json: async () => ({ links: [{ name: 'Invalid', href: '#contact', description: 123 }] }) })
     ];
 
     for (const response of responses) {
@@ -93,6 +95,34 @@ test('allows links without a decorative sticker', async () => {
     assert.equal(errors.length, 0);
     assert.equal(list.children[0].children.length, 1);
     assert.equal(list.children[0].className, 'social-links__item');
+    assert.equal(list.children[0].children[0].textContent, 'Contact');
+});
+
+test('renders local destination cards with their icons and descriptions', async () => {
+    const { list, errors } = await renderSocialLinks(async () => ({
+        ok: true,
+        json: async () => data
+    }));
+
+    assert.equal(errors.length, 0);
+    for (const [href, icon] of [
+        ['#contact', 'envelope-color.svg'],
+        ['#gallery', 'eye-show-svgrepo-com.svg']
+    ]) {
+        const index = data.links.findIndex((link) => link.href === href);
+        const link = data.links[index];
+        const card = list.children[index].children[0];
+        assert.equal(link.icon, icon);
+        assert.ok(link.description);
+        assert.equal(card.href, href);
+        assert.equal(card.children[0].src, 'assets/social-networks/' + icon);
+        assert.equal(card.children[0].alt, '');
+        assert.equal(card.children[1].children[0].textContent, link.name);
+        assert.equal(card.children[1].children[1].textContent, link.description);
+        assert.ok(fs.existsSync(path.join(root, card.children[0].src)));
+        const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+        assert.ok(html.includes(`src="assets/social-networks/${icon}"`));
+    }
 });
 
 test('the HTML fallback uses the same stickers as the JSON', () => {
@@ -102,6 +132,21 @@ test('the HTML fallback uses the same stickers as the JSON', () => {
         .map((match) => match[1]);
 
     assert.deepEqual(stickers, data.links.map((link) => link.sticker));
+});
+
+test('the HTML fallback uses the same translated social content as the JSON', () => {
+    const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+    const fallback = html.split('<ul class="social-links__list" data-social-list>')[1].split('</ul>')[0];
+
+    for (const link of data.links) {
+        assert.ok(fallback.includes(`>${link.name}</`));
+        if (link.description) {
+            assert.ok(fallback.includes(`>${link.description}</`));
+        }
+        if (link.handle) {
+            assert.ok(fallback.includes(`>${link.handle}</`));
+        }
+    }
 });
 
 test('renders a decorative sticker for each configured card', async () => {

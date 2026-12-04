@@ -1,48 +1,56 @@
 <!doctype html>
-<html lang="es-CO">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>LennDraws | Ilustración y animación independiente</title>
-  <meta name="description" content="Explora las ilustraciones, animaciones y el universo creativo de Lenn Vargas.">
+  <title>LennDraws | Independent illustration and animation</title>
+  <meta name="description" content="Explore the illustrations, animations, and creative world of Lenn Vargas.">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#252333">
   <meta property="og:type" content="website">
-  <meta property="og:locale" content="es_CO">
-  <meta property="og:title" content="LennDraws | Ilustración y animación">
-  <meta property="og:description" content="Dibujo cosas que no deberían tener vida. Por alguna razón, la tienen.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="LennDraws | Illustration and animation">
+  <meta property="og:description" content="I draw things that should not be alive. Somehow, they are.">
   <!-- Al desplegar: añadir og:url, og:image con URL absoluta, og:image:alt y canonical. Imagen: assets/identity/og-image.png. Revisar noindex. -->
   <link rel="icon" href="assets/identity/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles/main.css">
-  <script src="scripts/main.js" defer></script>
+  <link rel="stylesheet" href="styles/main.css?v=animation-alignment">
+  <script src="scripts/main.js?v=social-cards-2" defer></script>
 </head>
 <body class="site">
-  <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <!-- 01. Identidad, presentación y navegación -->
   <header class="profile" id="home">
-    <img class="profile__cover" src="assets/identity/hero-cover.png" alt="Lenn dibujando en su escritorio, rodeado de bocetos y personajes" fetchpriority="high" decoding="async">
+    <img class="profile__cover" src="assets/identity/hero-cover.png" alt="Lenn drawing at his desk, surrounded by sketches and characters" fetchpriority="high" decoding="async">
     <div class="profile__content">
       <div class="profile__identity">
-        <img class="profile__avatar" src="assets/identity/artist-avatar.png" alt="Retrato ilustrado de Lenn, con cabello oscuro y un lápiz detrás de la oreja" decoding="async">
-        <h1 class="profile__name">Leonardo «Lenn» Vargas</h1>
+        <button class="profile__avatar-trigger" type="button" popovertarget="profile-portrait" aria-label="Enlarge Lenn's profile picture">
+          <img class="profile__avatar" src="assets/identity/artist-avatar.png" alt="" decoding="async">
+        </button>
+        <h1 class="profile__name">Leonardo “Lenn” Vargas</h1>
       </div>
       <div class="profile__details">
-        <p class="profile__profession">Ilustrador y animador independiente · Cali, Colombia</p>
-        <p class="profile__tagline">Dibujo cosas que no deberían tener vida. Por alguna razón, la tienen.</p>
+        <p class="profile__profession">Independent illustrator and animator · Cali, Colombia</p>
+        <p class="profile__tagline">I draw things that should not be alive. Somehow, they are.</p>
       </div>
       <div class="profile__actions">
-        <a class="button button--primary" href="#gallery">Explora mi arte</a>
-        <a class="button button--secondary" href="#commissions">Solicita una comisión</a>
+        <a class="button button--primary" href="#gallery">Explore my art</a>
+        <a class="button button--secondary" href="#commissions">Request a commission</a>
       </div>
     </div>
   </header>
 
+  <div class="profile-portrait" id="profile-portrait" popover role="dialog" aria-labelledby="profile-portrait-title">
+    <h2 class="profile-portrait__title" id="profile-portrait-title">Lenn's profile picture</h2>
+    <button class="button button--secondary" type="button" popovertarget="profile-portrait" popovertargetaction="hide" autofocus>Close</button>
+    <img class="profile-portrait__image" src="assets/identity/artist-avatar.png" alt="Illustrated portrait of Lenn with dark hair and a pencil behind his ear" width="1254" height="1254" decoding="async">
+  </div>
+
   <main class="site__main" id="main-content" tabindex="-1">
     <!-- 02. Redes y enlaces personalizados (núcleo del paquete) -->
     <nav class="social-links" id="social-links" aria-labelledby="social-links-title">
-      <h2 class="social-links__title" id="social-links-title">Encuéntrame en internet</h2>
-      <p class="social-links__description">Cada plataforma tiene un pedacito de mi universo creativo. Los destinos aún no están habilitados.</p>
+      <h2 class="social-links__title" id="social-links-title">Find me online</h2>
+      <p class="social-links__description">Each platform holds a little piece of my creative world. Links are not available yet.</p>
       <!-- Lista de respaldo. El renderizador podrá sustituirla por datos validados sin imponer un máximo de enlaces. -->
       <ul class="social-links__list" data-social-list>
         <li class="social-links__item social-links__item--with-sticker">
@@ -51,7 +59,7 @@
             <div class="social-card__content">
               <span class="social-card__name">Instagram</span>
               <span class="social-card__handle">@lenndraws</span>
-              <p class="social-card__description">Ilustraciones, carruseles y bocetos</p>
+              <p class="social-card__description">Illustrations, carousels, and sketches</p>
             </div>
           </div>
           <img class="social-links__sticker" src="assets/decorative/stickers/lenn-sticker-instagram.png" alt="" width="1254" height="1254" loading="lazy" decoding="async">
@@ -62,7 +70,7 @@
             <div class="social-card__content">
               <span class="social-card__name">TikTok</span>
               <span class="social-card__handle">@lenn.dibuja</span>
-              <p class="social-card__description">Animaciones breves y humor</p>
+              <p class="social-card__description">Short animations and humor</p>
             </div>
           </div>
           <img class="social-links__sticker" src="assets/decorative/stickers/lenn-sticker-tiktok.png" alt="" width="1254" height="1254" loading="lazy" decoding="async">
@@ -73,7 +81,7 @@
             <div class="social-card__content">
               <span class="social-card__name">YouTube</span>
               <span class="social-card__handle">LennDraws Studio</span>
-              <p class="social-card__description">Speedpaints y procesos creativos</p>
+              <p class="social-card__description">Speedpaints and creative processes</p>
             </div>
           </div>
           <img class="social-links__sticker" src="assets/decorative/stickers/lenn-sticker-youtube.png" alt="" width="1254" height="1254" loading="lazy" decoding="async">
@@ -84,7 +92,7 @@
             <div class="social-card__content">
               <span class="social-card__name">Cara</span>
               <span class="social-card__handle">LennDraws</span>
-              <p class="social-card__description">Galería y proyectos personales</p>
+              <p class="social-card__description">Gallery and personal projects</p>
             </div>
           </div>
           <img class="social-links__sticker" src="assets/decorative/stickers/lenn-sticker-cara.png" alt="" width="1254" height="1254" loading="lazy" decoding="async">
@@ -94,8 +102,8 @@
             <img class="social-card__icon" src="assets/social-networks/discord-icon-svgrepo-com.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
             <div class="social-card__content">
               <span class="social-card__name">Discord</span>
-              <span class="social-card__handle">El Rincón de Lenn</span>
-              <p class="social-card__description">Comunidad y retos creativos</p>
+              <span class="social-card__handle">Lenn's Corner</span>
+              <p class="social-card__description">Community and creative challenges</p>
             </div>
           </div>
           <img class="social-links__sticker" src="assets/decorative/stickers/lenn-sticker-discord.png" alt="" width="1254" height="1254" loading="lazy" decoding="async">
@@ -106,17 +114,29 @@
             <div class="social-card__content">
               <span class="social-card__name">Ko-fi</span>
               <span class="social-card__handle">LennDraws</span>
-              <p class="social-card__description">Apoyo voluntario y contenido adicional</p>
+              <p class="social-card__description">Voluntary support and extra content</p>
             </div>
           </div>
           <img class="social-links__sticker" src="assets/decorative/stickers/lenn-sticker-ko-fi.png" alt="" width="1254" height="1254" loading="lazy" decoding="async">
         </li>
         <li class="social-links__item social-links__item--with-sticker">
-          <a class="social-card" href="#contact">Contacto y propuestas</a>
+          <a class="social-card" href="#contact">
+            <img class="social-card__icon" src="assets/social-networks/envelope-color.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+            <div class="social-card__content">
+              <span class="social-card__name">Contact and proposals</span>
+              <p class="social-card__description">Get in touch about commissions and collaborations</p>
+            </div>
+          </a>
           <img class="social-links__sticker" src="assets/decorative/stickers/lenn-sticker-contact.png" alt="" width="1254" height="1254" loading="lazy" decoding="async">
         </li>
         <li class="social-links__item social-links__item--with-sticker">
-          <a class="social-card" href="#gallery">Explorar obras</a>
+          <a class="social-card" href="#gallery">
+            <img class="social-card__icon" src="assets/social-networks/eye-show-svgrepo-com.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+            <div class="social-card__content">
+              <span class="social-card__name">Explore artwork</span>
+              <p class="social-card__description">Discover illustrations and creative ideas</p>
+            </div>
+          </a>
           <img class="social-links__sticker" src="assets/decorative/stickers/lenn-sticker-gallery.png" alt="" width="1254" height="1254" loading="lazy" decoding="async">
         </li>
       </ul>
@@ -135,40 +155,40 @@
     <!-- 03. Galería de obras: filtro local y visor ampliado -->
     <section class="gallery" id="gallery" aria-labelledby="gallery-title" data-gallery>
       <header class="section-heading">
-        <h2 class="section-heading__title" id="gallery-title">Mi pequeña galería</h2>
-        <p class="section-heading__description">Personajes, ideas absurdas y un poquito de caos creativo.</p>
+        <h2 class="section-heading__title" id="gallery-title">My little gallery</h2>
+        <p class="section-heading__description">Characters, absurd ideas, and a little creative chaos.</p>
       </header>
       <!-- Mostrar los filtros solo después de inicializar los eventos de JS. -->
       <fieldset class="gallery__filters" data-gallery-filters hidden>
-        <legend class="gallery__filter-title">Filtrar obras por categoría</legend>
-        <button class="gallery__filter" type="button" data-gallery-filter="all" aria-pressed="true" aria-controls="gallery-list">Todas</button>
+        <legend class="gallery__filter-title">Filter artwork by category</legend>
+        <button class="gallery__filter" type="button" data-gallery-filter="all" aria-pressed="true" aria-controls="gallery-list">All</button>
         <button class="gallery__filter" type="button" data-gallery-filter="humor" aria-pressed="false" aria-controls="gallery-list">Humor</button>
-        <button class="gallery__filter" type="button" data-gallery-filter="characters" aria-pressed="false" aria-controls="gallery-list">Personajes</button>
-        <button class="gallery__filter" type="button" data-gallery-filter="creative-process" aria-pressed="false" aria-controls="gallery-list">Proceso creativo</button>
+        <button class="gallery__filter" type="button" data-gallery-filter="characters" aria-pressed="false" aria-controls="gallery-list">Characters</button>
+        <button class="gallery__filter" type="button" data-gallery-filter="creative-process" aria-pressed="false" aria-controls="gallery-list">Creative process</button>
       </fieldset>
       <p class="gallery__status" role="status" data-gallery-status></p>
       <ul class="gallery__list" id="gallery-list" data-gallery-list>
         <li class="gallery__item" data-gallery-item data-category="humor">
-          <a class="artwork-card__link" href="assets/gallery/monday-has-feelings.png" data-artwork-open aria-label="Ampliar: El lunes también tiene sentimientos">
+          <a class="artwork-card__link" href="assets/gallery/monday-has-feelings.png" data-artwork-open aria-label="Enlarge: Monday has feelings too">
             <figure class="artwork-card">
-              <img class="artwork-card__image" src="assets/gallery/monday-has-feelings.png" alt="Un calendario que representa el lunes recibe consuelo de Lenn" loading="lazy" decoding="async">
-              <figcaption class="artwork-card__caption">El lunes también tiene sentimientos</figcaption>
+              <img class="artwork-card__image" src="assets/gallery/monday-has-feelings.png" alt="Lenn comforts a calendar representing Monday" loading="lazy" decoding="async">
+              <figcaption class="artwork-card__caption">Monday has feelings too</figcaption>
             </figure>
           </a>
         </li>
         <li class="gallery__item" data-gallery-item data-category="characters">
-          <a class="artwork-card__link" href="assets/gallery/desk-creatures.png" data-artwork-open aria-label="Ampliar: Criaturas de escritorio">
+          <a class="artwork-card__link" href="assets/gallery/desk-creatures.png" data-artwork-open aria-label="Enlarge: Desk creatures">
             <figure class="artwork-card">
-              <img class="artwork-card__image" src="assets/gallery/desk-creatures.png" alt="Objetos de escritorio personificados, como una taza, un lápiz y un clip" loading="lazy" decoding="async">
-              <figcaption class="artwork-card__caption">Criaturas de escritorio</figcaption>
+              <img class="artwork-card__image" src="assets/gallery/desk-creatures.png" alt="Personified desk objects, including a mug, a pencil, and a paper clip" loading="lazy" decoding="async">
+              <figcaption class="artwork-card__caption">Desk creatures</figcaption>
             </figure>
           </a>
         </li>
         <li class="gallery__item" data-gallery-item data-category="humor">
-          <a class="artwork-card__link" href="assets/gallery/my-social-battery.png" data-artwork-open aria-label="Ampliar: Mi batería social">
+          <a class="artwork-card__link" href="assets/gallery/my-social-battery.png" data-artwork-open aria-label="Enlarge: My social battery">
             <figure class="artwork-card">
-              <img class="artwork-card__image" src="assets/gallery/my-social-battery.png" alt="Lenn agotado junto a una batería personificada casi descargada" loading="lazy" decoding="async">
-              <figcaption class="artwork-card__caption">Mi batería social</figcaption>
+              <img class="artwork-card__image" src="assets/gallery/my-social-battery.png" alt="An exhausted Lenn beside a nearly depleted personified battery" loading="lazy" decoding="async">
+              <figcaption class="artwork-card__caption">My social battery</figcaption>
             </figure>
           </a>
         </li>
@@ -176,27 +196,27 @@
           <img class="gallery__sticker" src="assets/decorative/stickers/sticker-eraser.png" alt="" width="1254" height="1254" loading="lazy" decoding="async">
         </li>
         <li class="gallery__item" data-gallery-item data-category="creative-process">
-          <a class="artwork-card__link" href="assets/gallery/anatomy-of-a-bad-idea.png" data-artwork-open aria-label="Ampliar: Anatomía de una mala idea">
+          <a class="artwork-card__link" href="assets/gallery/anatomy-of-a-bad-idea.png" data-artwork-open aria-label="Enlarge: Anatomy of a bad idea">
             <figure class="artwork-card">
-              <img class="artwork-card__image" src="assets/gallery/anatomy-of-a-bad-idea.png" alt="Una bombilla agrietada con anotaciones sobre las malas ideas" loading="lazy" decoding="async">
-              <figcaption class="artwork-card__caption">Anatomía de una mala idea</figcaption>
+              <img class="artwork-card__image" src="assets/gallery/anatomy-of-a-bad-idea.png" alt="A cracked light bulb with notes about bad ideas" loading="lazy" decoding="async">
+              <figcaption class="artwork-card__caption">Anatomy of a bad idea</figcaption>
             </figure>
           </a>
         </li>
         <li class="gallery__item" data-gallery-item data-category="creative-process">
-          <a class="artwork-card__link" href="assets/gallery/creative-block-monster.png" data-artwork-open aria-label="Ampliar: El monstruo del bloqueo creativo">
+          <a class="artwork-card__link" href="assets/gallery/creative-block-monster.png" data-artwork-open aria-label="Enlarge: The creative block monster">
             <figure class="artwork-card">
-              <img class="artwork-card__image" src="assets/gallery/creative-block-monster.png" alt="Un monstruo violeta representa el bloqueo creativo de Lenn" loading="lazy" decoding="async">
-              <figcaption class="artwork-card__caption">El monstruo del bloqueo creativo</figcaption>
+              <img class="artwork-card__image" src="assets/gallery/creative-block-monster.png" alt="A purple monster represents Lenn's creative block" loading="lazy" decoding="async">
+              <figcaption class="artwork-card__caption">The creative block monster</figcaption>
             </figure>
           </a>
         </li>
       </ul>
       <!-- Sin JS, los enlaces abren la imagen directamente. Con JS, showModal(), Escape y restauración del foco. -->
       <dialog class="artwork-viewer" aria-labelledby="artwork-viewer-title" data-artwork-viewer>
-        <h2 class="artwork-viewer__title" id="artwork-viewer-title" data-artwork-title>Vista ampliada</h2>
+        <h2 class="artwork-viewer__title" id="artwork-viewer-title" data-artwork-title>Enlarged artwork</h2>
         <form method="dialog" class="artwork-viewer__actions">
-          <button class="button button--secondary" type="submit" autofocus>Cerrar visor</button>
+          <button class="button button--secondary" type="submit" autofocus>Close viewer</button>
         </form>
         <div class="artwork-viewer__content" data-artwork-content></div>
       </dialog>
@@ -205,27 +225,27 @@
     <!-- 04. Animaciones destacadas: reproducción voluntaria -->
     <section class="animations" id="animations" aria-labelledby="animations-title">
       <header class="section-heading">
-        <h2 class="section-heading__title" id="animations-title">Mis dibujos en movimiento</h2>
-        <p class="section-heading__description">Pequeñas historias que cobran vida.</p>
+        <h2 class="section-heading__title" id="animations-title">My drawings in motion</h2>
+        <p class="section-heading__description">Little stories brought to life.</p>
       </header>
       <div class="animations__list">
         <article class="animation-card">
-          <h3 class="animation-card__title" id="my-brain-at-3am-title">Mi cerebro a las 3 a. m.</h3>
+          <h3 class="animation-card__title" id="my-brain-at-3am-title">My brain at 3 a.m.</h3>
           <video class="animation-card__video" controls playsinline preload="none" poster="assets/animations/my-brain-at-3am-poster.png" aria-labelledby="my-brain-at-3am-title">
             <source src="assets/animations/IloveMP4_my-brain-at-3am.mp4" type="video/mp4">
-            <p>Tu navegador no admite este vídeo. <a href="assets/animations/IloveMP4_my-brain-at-3am.mp4">Abrir el archivo MP4</a>.</p>
+            <p>Your browser does not support this video. <a href="assets/animations/IloveMP4_my-brain-at-3am.mp4">Open the MP4 file</a>.</p>
           </video>
           <!-- Añadir track WebVTT y/o alternativa textual completa tras revisar el vídeo real. -->
-          <p class="animation-card__description">Una secuencia absurda de pensamientos que aparecen justo cuando Lenn intenta dormir.</p>
+          <p class="animation-card__description">An absurd sequence of thoughts that appear just as Lenn tries to sleep.</p>
         </article>
         <article class="animation-card">
-          <h3 class="animation-card__title" id="when-the-sketch-comes-alive-title">Cuando el boceto cobra vida</h3>
+          <h3 class="animation-card__title" id="when-the-sketch-comes-alive-title">When the sketch comes alive</h3>
           <video class="animation-card__video" controls playsinline preload="none" poster="assets/animations/when-the-sketch-comes-alive-poster.png" aria-labelledby="when-the-sketch-comes-alive-title">
             <source src="assets/animations/IloveMP4_when-the-sketch-comes-alive.mp4" type="video/mp4">
-            <p>Tu navegador no admite este vídeo. <a href="assets/animations/IloveMP4_when-the-sketch-comes-alive.mp4">Abrir el archivo MP4</a>.</p>
+            <p>Your browser does not support this video. <a href="assets/animations/IloveMP4_when-the-sketch-comes-alive.mp4">Open the MP4 file</a>.</p>
           </video>
           <!-- Añadir track WebVTT y/o alternativa textual completa tras revisar el vídeo real. -->
-          <p class="animation-card__description">Una criatura dibujada descubre que puede moverse e interactuar con el mundo.</p>
+          <p class="animation-card__description">A drawn creature discovers it can move and interact with the world.</p>
         </article>
       </div>
     </section>
@@ -233,27 +253,27 @@
     <!-- 05. Comisiones: tres servicios -->
     <section class="commissions" id="commissions" aria-labelledby="commissions-title">
       <header class="section-heading">
-        <h2 class="section-heading__title" id="commissions-title">Hagamos algo juntos</h2>
-        <p class="section-heading__description">¿Tienes una idea? Podemos convertirla en una ilustración o animación.</p>
+        <h2 class="section-heading__title" id="commissions-title">Let's make something together</h2>
+        <p class="section-heading__description">Have an idea? We can turn it into an illustration or animation.</p>
       </header>
       <div class="commissions__list">
         <article class="commission-card">
-          <img class="commission-card__image" src="assets/Illustrations/ommission-illustration.png" alt="Muestra de una ilustración personalizada desde el boceto hasta el resultado" loading="lazy" decoding="async">
-          <h3 class="commission-card__title">Ilustraciones personalizadas</h3>
-          <p class="commission-card__description">Personajes e ilustraciones adaptados a tu idea.</p>
-          <a class="button button--secondary" href="#commission-form" data-commission-select="illustration" aria-label="Consultar sobre ilustraciones personalizadas">Consultar</a>
+          <img class="commission-card__image" src="assets/Illustrations/ommission-illustration.png" alt="A custom illustration from sketch to finished piece" loading="lazy" decoding="async">
+          <h3 class="commission-card__title">Custom illustrations</h3>
+          <p class="commission-card__description">Characters and illustrations tailored to your idea.</p>
+          <a class="button button--secondary" href="#commission-form" data-commission-select="illustration" aria-label="Ask about this: custom illustrations">Ask about this</a>
         </article>
         <article class="commission-card">
-          <img class="commission-card__image" src="assets/Illustrations/character-design-sheet.webp.png" alt="Hoja de diseño con vistas, poses y expresiones de un personaje" loading="lazy" decoding="async">
-          <h3 class="commission-card__title">Diseño de personajes</h3>
-          <p class="commission-card__description">Explora la apariencia, las poses y las expresiones de tu personaje.</p>
-          <a class="button button--secondary" href="#commission-form" data-commission-select="character-design" aria-label="Consultar sobre diseño de personajes">Consultar</a>
+          <img class="commission-card__image" src="assets/Illustrations/character-design-sheet.webp.png" alt="Character design sheet with views, poses, and expressions" loading="lazy" decoding="async">
+          <h3 class="commission-card__title">Character design</h3>
+          <p class="commission-card__description">Explore your character's appearance, poses, and expressions.</p>
+          <a class="button button--secondary" href="#commission-form" data-commission-select="character-design" aria-label="Ask about this: character design">Ask about this</a>
         </article>
         <article class="commission-card">
-          <img class="commission-card__image" src="assets/Illustrations/animation-commission.png" alt="Cuatro fotogramas muestran la preparación, el impulso, el salto y el aterrizaje de una criatura" loading="lazy" decoding="async">
-          <h3 class="commission-card__title">Animaciones breves</h3>
-          <p class="commission-card__description">Pequeñas secuencias animadas con personalidad.</p>
-          <a class="button button--secondary" href="#commission-form" data-commission-select="animation" aria-label="Consultar sobre animaciones breves">Consultar</a>
+          <img class="commission-card__image" src="assets/Illustrations/animation-commission.png" alt="Four frames show a creature preparing, pushing off, jumping, and landing" loading="lazy" decoding="async">
+          <h3 class="commission-card__title">Short animations</h3>
+          <p class="commission-card__description">Short animated sequences full of personality.</p>
+          <a class="button button--secondary" href="#commission-form" data-commission-select="animation" aria-label="Ask about this: short animations">Ask about this</a>
         </article>
         <img class="commissions__sticker" src="assets/decorative/stickers/sticker-pencil.png" alt="" width="1254" height="1254" loading="lazy" decoding="async">
       </div>
@@ -262,24 +282,24 @@
     <!-- 06. Comunidad y reto creativo (participación externa) -->
     <section class="community" id="community" aria-labelledby="community-title">
       <header class="section-heading">
-        <h2 class="section-heading__title" id="community-title">El rincón de Lenn</h2>
-        <p class="section-heading__description">Un espacio para compartir dibujos y nuevas ideas.</p>
+        <h2 class="section-heading__title" id="community-title">Lenn's corner</h2>
+        <p class="section-heading__description">A space to share drawings and new ideas.</p>
       </header>
       <article class="challenge">
-        <img class="challenge__cover" src="assets/Illustrations/creative-challenge-cover.png" alt="Lenn muestra un dibujo de un gato e invita a participar en el reto creativo" loading="lazy" decoding="async">
-        <h3 class="challenge__title">Reto: dale vida a un objeto cotidiano</h3>
+        <img class="challenge__cover" src="assets/Illustrations/creative-challenge-cover.png" alt="Lenn shows a drawing of a cat and invites you to join the creative challenge" loading="lazy" decoding="async">
+        <h3 class="challenge__title">Challenge: bring an everyday object to life</h3>
         <div class="challenge__details">
-          <p class="challenge__description">Imagina cómo sería un objeto de tu escritorio si tuviera personalidad propia.</p>
-          <h4 class="challenge__rules-title">¿Cómo participar?</h4>
+          <p class="challenge__description">Imagine what an object on your desk would be like if it had a personality of its own.</p>
+          <h4 class="challenge__rules-title">How to participate</h4>
           <ol class="challenge__rules">
-            <li class="challenge__rule">Elige un objeto cotidiano.</li>
-            <li class="challenge__rule">Dibújalo como un personaje original.</li>
-            <li class="challenge__rule">Comparte tu versión en la comunidad cuando esté disponible.</li>
+            <li class="challenge__rule">Choose an everyday object.</li>
+            <li class="challenge__rule">Draw it as an original character.</li>
+            <li class="challenge__rule">Share your version in the community when it becomes available.</li>
           </ol>
         </div>
         <div class="challenge__actions">
-          <a class="button button--primary" href="#" aria-label="Unirme a Discord (enlace pendiente)">Unirme a Discord</a>
-          <a class="button button--secondary" href="#idea-generator">Buscar inspiración</a>
+          <a class="button button--primary" href="#" aria-label="Join Discord (link coming soon)">Join Discord</a>
+          <a class="button button--secondary" href="#idea-generator">Find inspiration</a>
         </div>
       </article>
     </section>
@@ -287,92 +307,92 @@
     <!-- 07. Herramienta personalizada: generador local de ideas -->
     <section class="idea-generator" id="idea-generator" aria-labelledby="idea-generator-title" data-idea-generator>
       <header class="section-heading">
-        <h2 class="section-heading__title" id="idea-generator-title">Dale una idea a Lenn</h2>
-        <p class="section-heading__description">Genera un reto de dibujo a partir de ideas preparadas.</p>
+        <h2 class="section-heading__title" id="idea-generator-title">Give Lenn an idea</h2>
+        <p class="section-heading__description">Generate a drawing challenge from a collection of ideas.</p>
       </header>
       <img class="idea-generator__mascot" src="assets/decorative/stickers/sticker-creative-monster.png" alt="" width="128" height="128" loading="lazy" decoding="async">
-      <div class="idea-generator__result" id="idea-result" role="status" data-idea-result>Tu próxima idea aparecerá aquí.</div>
+      <div class="idea-generator__result" id="idea-result" role="status" data-idea-result>Your next idea will appear here.</div>
       <div class="idea-generator__actions">
-        <button class="button button--primary" type="button" data-idea-generate aria-controls="idea-result" disabled>Generar idea</button>
-        <button class="button button--secondary" type="button" data-idea-copy disabled>Copiar idea</button>
+        <button class="button button--primary" type="button" data-idea-generate aria-controls="idea-result" disabled>Generate idea</button>
+        <button class="button button--secondary" type="button" data-idea-copy disabled>Copy idea</button>
       </div>
-      <p class="idea-generator__status" role="status" data-idea-status>Generador pendiente de inicializar.</p>
-      <noscript><p>Activa JavaScript para utilizar el generador de ideas.</p></noscript>
+      <p class="idea-generator__status" role="status" data-idea-status>The idea generator has not started yet.</p>
+      <noscript><p>Enable JavaScript to use the idea generator.</p></noscript>
     </section>
 
     <!-- 08. Contacto y propuestas: dos formularios independientes -->
     <section class="contact" id="contact" aria-labelledby="contact-title">
       <header class="section-heading">
-        <h2 class="section-heading__title" id="contact-title">Hablemos</h2>
-        <p class="section-heading__description">Cuéntame qué tienes en mente.</p>
+        <h2 class="section-heading__title" id="contact-title">Let's talk</h2>
+        <p class="section-heading__description">Tell me what you have in mind.</p>
       </header>
       <img class="contact__illustration" src="assets/Illustrations/contact-character.png" alt="" loading="lazy" decoding="async">
-      <p class="contact__notice" id="contact-notice">Esta página es una demo. Consulta a Miro, su creador, sobre su servicio Link in Bio. FormSubmit envía tus mensajes a mirodev20@gmail.com y los conserva 30 días. Evita compartir datos sensibles.</p>
+      <p class="contact__notice" id="contact-notice">This page is a demo. Ask its creator, Miro, about his Link in Bio service. FormSubmit sends your messages to mirodev20@gmail.com and keeps them for 30 days. Please do not share sensitive information.</p>
       <div class="contact__forms">
         <form class="contact-form" id="commission-form" action="https://formsubmit.co/mirodev20@gmail.com" method="post" aria-labelledby="commission-title" aria-describedby="contact-notice" data-contact-form="commission">
-          <h3 class="contact-form__title" id="commission-title">Solicitud de comisión</h3>
-          <input type="hidden" name="_subject" value="Solicitud de comisión">
+          <h3 class="contact-form__title" id="commission-title">Commission request</h3>
+          <input type="hidden" name="_subject" value="Commission request">
           <fieldset class="contact-form__fields" data-form-fields>
-            <legend class="contact-form__legend">Todos los campos son obligatorios</legend>
+            <legend class="contact-form__legend">All fields are required</legend>
             <div class="contact-form__field">
-              <label class="contact-form__label" for="commission-name">Nombre</label>
-              <input class="contact-form__input" id="commission-name" name="name" type="text" autocomplete="name" placeholder="Tu nombre" required maxlength="100">
+              <label class="contact-form__label" for="commission-name">Name</label>
+              <input class="contact-form__input" id="commission-name" name="name" type="text" autocomplete="name" placeholder="Your name" required maxlength="100">
             </div>
             <div class="contact-form__field">
-              <label class="contact-form__label" for="commission-email">Correo electrónico</label>
-              <input class="contact-form__input" id="commission-email" name="email" type="email" autocomplete="email" placeholder="nombre@example.com" required maxlength="254">
+              <label class="contact-form__label" for="commission-email">Email address</label>
+              <input class="contact-form__input" id="commission-email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required maxlength="254">
             </div>
             <div class="contact-form__field">
-              <label class="contact-form__label" for="commission-type">Asunto</label>
+              <label class="contact-form__label" for="commission-type">Subject</label>
               <select class="contact-form__input" id="commission-type" name="type" data-commission-type required>
-                <option value="" selected disabled>Selecciona un asunto</option>
-                <option>Paquetes y precios</option>
-                <option>Diseño y personalización</option>
-                <option>Funciones e integraciones</option>
-                <option>Proceso y plazos de entrega</option>
-                <option>Actualizaciones y soporte</option>
-                <option>Otra consulta</option>
+                <option value="" selected disabled>Select a subject</option>
+                <option>Packages and pricing</option>
+                <option>Design and customization</option>
+                <option>Features and integrations</option>
+                <option>Process and delivery timelines</option>
+                <option>Updates and support</option>
+                <option>Other inquiry</option>
               </select>
             </div>
             <div class="contact-form__field">
-              <label class="contact-form__label" for="commission-message">Mensaje</label>
-              <textarea class="contact-form__input contact-form__input--textarea" id="commission-message" name="message" rows="5" placeholder="Cuéntame sobre tu idea" required maxlength="2000"></textarea>
+              <label class="contact-form__label" for="commission-message">Message</label>
+              <textarea class="contact-form__input contact-form__input--textarea" id="commission-message" name="message" rows="5" placeholder="Tell me about your idea" required maxlength="2000"></textarea>
             </div>
-            <button class="button button--primary" type="submit" data-form-submit>Enviar propuesta</button>
+            <button class="button button--primary" type="submit" data-form-submit>Send proposal</button>
           </fieldset>
           <p class="contact-form__status" role="status" data-form-status></p>
           <p class="contact-form__error" role="alert" data-form-error></p>
         </form>
         <form class="contact-form" id="collaboration-form" action="https://formsubmit.co/mirodev20@gmail.com" method="post" aria-labelledby="collaboration-title" aria-describedby="contact-notice" data-contact-form="collaboration">
-          <h3 class="contact-form__title" id="collaboration-title">Colaboración creativa</h3>
-          <input type="hidden" name="_subject" value="Propuesta de colaboración">
+          <h3 class="contact-form__title" id="collaboration-title">Creative collaboration</h3>
+          <input type="hidden" name="_subject" value="Collaboration proposal">
           <fieldset class="contact-form__fields" data-form-fields>
-            <legend class="contact-form__legend">Todos los campos son obligatorios</legend>
+            <legend class="contact-form__legend">All fields are required</legend>
             <div class="contact-form__field">
-              <label class="contact-form__label" for="collaboration-name">Nombre</label>
-              <input class="contact-form__input" id="collaboration-name" name="name" type="text" autocomplete="name" placeholder="Tu nombre" required maxlength="100">
+              <label class="contact-form__label" for="collaboration-name">Name</label>
+              <input class="contact-form__input" id="collaboration-name" name="name" type="text" autocomplete="name" placeholder="Your name" required maxlength="100">
             </div>
             <div class="contact-form__field">
-              <label class="contact-form__label" for="collaboration-email">Correo electrónico</label>
-              <input class="contact-form__input" id="collaboration-email" name="email" type="email" autocomplete="email" placeholder="nombre@example.com" required maxlength="254">
+              <label class="contact-form__label" for="collaboration-email">Email address</label>
+              <input class="contact-form__input" id="collaboration-email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required maxlength="254">
             </div>
             <div class="contact-form__field">
-              <label class="contact-form__label" for="collaboration-subject">Asunto</label>
+              <label class="contact-form__label" for="collaboration-subject">Subject</label>
               <select class="contact-form__input" id="collaboration-subject" name="subject" required>
-                <option value="" selected disabled>Selecciona un asunto</option>
-                <option>Paquetes y precios</option>
-                <option>Diseño y personalización</option>
-                <option>Funciones e integraciones</option>
-                <option>Proceso y plazos de entrega</option>
-                <option>Actualizaciones y soporte</option>
-                <option>Otra consulta</option>
+                <option value="" selected disabled>Select a subject</option>
+                <option>Packages and pricing</option>
+                <option>Design and customization</option>
+                <option>Features and integrations</option>
+                <option>Process and delivery timelines</option>
+                <option>Updates and support</option>
+                <option>Other inquiry</option>
               </select>
             </div>
             <div class="contact-form__field">
-              <label class="contact-form__label" for="collaboration-message">Mensaje</label>
-              <textarea class="contact-form__input contact-form__input--textarea" id="collaboration-message" name="message" rows="5" placeholder="Cuéntame sobre tu propuesta" required maxlength="2000"></textarea>
+              <label class="contact-form__label" for="collaboration-message">Message</label>
+              <textarea class="contact-form__input contact-form__input--textarea" id="collaboration-message" name="message" rows="5" placeholder="Tell me about your proposal" required maxlength="2000"></textarea>
             </div>
-            <button class="button button--primary" type="submit" data-form-submit>Enviar propuesta</button>
+            <button class="button button--primary" type="submit" data-form-submit>Send proposal</button>
           </fieldset>
           <p class="contact-form__status" role="status" data-form-status></p>
           <p class="contact-form__error" role="alert" data-form-error></p>
@@ -384,9 +404,9 @@
   <!-- 09. Pie de página -->
   <footer class="site-footer">
     <img class="site-footer__logo" src="assets/identity/lenndraws-logo.png" alt="LennDraws" loading="lazy" decoding="async">
-    <p class="site-footer__description">Ilustración, animación y personajes.</p>
-    <p class="site-footer__notice">Proyecto demostrativo · personaje ficticio.</p>
-    <a class="site-footer__link" href="#home">Volver al inicio</a>
+    <p class="site-footer__description">Illustration, animation, and characters.</p>
+    <p class="site-footer__notice">Demo project · fictional character.</p>
+    <a class="site-footer__link" href="#home">Back to top</a>
   </footer>
 </body>
 </html>

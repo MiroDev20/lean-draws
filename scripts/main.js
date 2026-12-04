@@ -5,14 +5,14 @@
     'use strict';
 
     const IDEA_PROMPTS = Object.freeze([
-        'Dibuja una taza que se cree una nave espacial.',
-        'Imagina un lápiz que siempre llega tarde.',
-        'Convierte una media perdida en detective.',
-        'Diseña un cactus que quiere dar abrazos.',
-        'Dibuja una nube que guarda secretos.',
-        'Haz que una tostadora tenga miedo del pan.',
-        'Crea un personaje para un botón que nadie encuentra.',
-        'Imagina qué haría una planta durante sus vacaciones.'
+        'Draw a mug that thinks it is a spaceship.',
+        'Imagine a pencil that is always late.',
+        'Turn a lost sock into a detective.',
+        'Design a cactus that wants to give hugs.',
+        'Draw a cloud that keeps secrets.',
+        'Give a toaster a fear of bread.',
+        'Create a character for a button no one can find.',
+        'Imagine what a plant would do on vacation.'
     ]);
 
     async function initializeSocialLinks() {
@@ -23,7 +23,7 @@
         }
 
         try {
-            const response = await fetch('data/social-links.json');
+            const response = await fetch('data/social-links.json?v=social-cards-2');
 
             if (!response.ok) {
                 throw new Error('Social links request failed: ' + response.status);
@@ -51,50 +51,82 @@
                     throw new Error('Invalid social link sticker: ' + link.name);
                 }
 
+                if (link.icon !== undefined
+                    && (typeof link.icon !== 'string'
+                        || !/^[a-zA-Z0-9_-]+\.svg$/.test(link.icon))) {
+                    throw new Error('Invalid social link icon: ' + link.name);
+                }
+
+                if (link.description !== undefined && typeof link.description !== 'string') {
+                    throw new Error('Invalid social link description: ' + link.name);
+                }
+
+                if (link.handle !== undefined && typeof link.handle !== 'string') {
+                    throw new Error('Invalid social link handle: ' + link.name);
+                }
+
+                let card;
+
                 if (link.href !== undefined) {
                     if (typeof link.href !== 'string' || !/^#[a-zA-Z][\w-]*$/.test(link.href)) {
                         throw new Error('Only local section links are allowed.');
                     }
 
-                    const anchor = document.createElement('a');
-                    anchor.className = 'social-card';
-                    anchor.href = link.href;
-                    anchor.textContent = link.name;
-                    item.append(anchor);
+                    card = document.createElement('a');
+                    card.className = 'social-card';
+                    card.href = link.href;
                 } else {
                     if (typeof link.icon !== 'string'
-                        || !/^[a-zA-Z0-9_-]+\.svg$/.test(link.icon)
                         || typeof link.handle !== 'string'
                         || typeof link.description !== 'string') {
                         throw new Error('Invalid unavailable social link: ' + link.name);
                     }
 
-                    const card = document.createElement('div');
+                    card = document.createElement('div');
+                    card.className = 'social-card social-card--unavailable';
+                }
+
+                if (link.icon || link.description) {
                     const icon = document.createElement('img');
                     const content = document.createElement('div');
                     const name = document.createElement('span');
-                    const handle = document.createElement('span');
-                    const description = document.createElement('p');
 
-                    card.className = 'social-card social-card--unavailable';
-                    icon.className = 'social-card__icon';
-                    icon.src = 'assets/social-networks/' + link.icon;
-                    icon.alt = '';
-                    icon.width = 48;
-                    icon.height = 48;
-                    icon.loading = 'lazy';
-                    icon.decoding = 'async';
+                    if (link.icon) {
+                        icon.className = 'social-card__icon';
+                        icon.src = 'assets/social-networks/' + link.icon;
+                        icon.alt = '';
+                        icon.width = 48;
+                        icon.height = 48;
+                        icon.loading = 'lazy';
+                        icon.decoding = 'async';
+                        card.append(icon);
+                    }
+
                     content.className = 'social-card__content';
                     name.className = 'social-card__name';
                     name.textContent = link.name;
-                    handle.className = 'social-card__handle';
-                    handle.textContent = link.handle;
-                    description.className = 'social-card__description';
-                    description.textContent = link.description;
-                    content.append(name, handle, description);
-                    card.append(icon, content);
-                    item.append(card);
+                    content.append(name);
+
+                    if (link.handle !== undefined) {
+                        const handle = document.createElement('span');
+                        handle.className = 'social-card__handle';
+                        handle.textContent = link.handle;
+                        content.append(handle);
+                    }
+
+                    if (link.description !== undefined) {
+                        const description = document.createElement('p');
+                        description.className = 'social-card__description';
+                        description.textContent = link.description;
+                        content.append(description);
+                    }
+
+                    card.append(content);
+                } else {
+                    card.textContent = link.name;
                 }
+
+                item.append(card);
 
                 if (link.sticker) {
                     const sticker = document.createElement('img');
@@ -157,13 +189,14 @@
                     }
                 });
 
-                status.textContent = 'Se muestran ' + visibleCount + ' '
-                    + (visibleCount === 1 ? 'obra.' : 'obras.');
+                status.textContent = 'Showing ' + visibleCount + ' '
+                    + (visibleCount === 1 ? 'artwork.' : 'artworks.');
             });
         });
 
         filters.hidden = false;
-        status.textContent = 'Se muestran ' + items.length + ' obras.';
+        status.textContent = 'Showing ' + items.length + ' '
+            + (items.length === 1 ? 'artwork.' : 'artworks.');
     }
 
     function initializeArtworkViewer() {
@@ -236,7 +269,7 @@
         let previousIndex = -1;
 
         generateButton.disabled = false;
-        status.textContent = 'Elige generar para recibir una idea de dibujo.';
+        status.textContent = 'Generate a drawing idea to get started.';
 
         generateButton.addEventListener('click', function () {
             let nextIndex = Math.floor(Math.random() * IDEA_PROMPTS.length);
@@ -249,7 +282,7 @@
             currentIdea = IDEA_PROMPTS[nextIndex];
             result.textContent = currentIdea;
             copyButton.disabled = false;
-            status.textContent = 'Nueva idea lista.';
+            status.textContent = 'New idea ready.';
         });
 
         copyButton.addEventListener('click', function () {
@@ -258,17 +291,17 @@
             }
 
             if (!navigator.clipboard || typeof navigator.clipboard.writeText !== 'function') {
-                status.textContent = 'No se puede copiar desde este navegador. Selecciona la idea y cópiala manualmente.';
+                status.textContent = 'Copying is not available in this browser. Select the idea and copy it manually.';
                 return;
             }
 
             navigator.clipboard.writeText(currentIdea)
                 .then(function () {
-                    status.textContent = 'Idea copiada.';
+                    status.textContent = 'Idea copied.';
                 })
                 .catch(function (error) {
                     console.error('Could not copy the drawing prompt.', error);
-                    status.textContent = 'No se pudo copiar. Selecciona la idea y cópiala manualmente.';
+                    status.textContent = 'Could not copy the idea. Select it and copy it manually.';
                 });
         });
     }

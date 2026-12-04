@@ -3,53 +3,57 @@
         {
             "name": "Instagram",
             "handle": "@lenndraws",
-            "description": "Ilustraciones, carruseles y bocetos",
+            "description": "Illustrations, carousels, and sketches",
             "icon": "instagram-color.svg",
             "sticker": "lenn-sticker-instagram.png"
         },
         {
             "name": "TikTok",
             "handle": "@lenn.dibuja",
-            "description": "Animaciones breves y humor",
+            "description": "Short animations and humor",
             "icon": "tiktok-color.svg",
             "sticker": "lenn-sticker-tiktok.png"
         },
         {
             "name": "YouTube",
             "handle": "LennDraws Studio",
-            "description": "Speedpaints y procesos creativos",
+            "description": "Speedpaints and creative processes",
             "icon": "youtube-color.svg",
             "sticker": "lenn-sticker-youtube.png"
         },
         {
             "name": "Cara",
             "handle": "LennDraws",
-            "description": "Galería y proyectos personales",
+            "description": "Gallery and personal projects",
             "icon": "cara-logo.svg",
             "sticker": "lenn-sticker-cara.png"
         },
         {
             "name": "Discord",
-            "handle": "El Rincón de Lenn",
-            "description": "Comunidad y retos creativos",
+            "handle": "Lenn's Corner",
+            "description": "Community and creative challenges",
             "icon": "discord-icon-svgrepo-com.svg",
             "sticker": "lenn-sticker-discord.png"
         },
         {
             "name": "Ko-fi",
             "handle": "LennDraws",
-            "description": "Apoyo voluntario y contenido adicional",
+            "description": "Voluntary support and extra content",
             "icon": "kofi_symbol.svg",
             "sticker": "lenn-sticker-ko-fi.png"
         },
         {
-            "name": "Contacto y propuestas",
+            "name": "Contact and proposals",
             "href": "#contact",
+            "icon": "envelope-color.svg",
+            "description": "Get in touch about commissions and collaborations",
             "sticker": "lenn-sticker-contact.png"
         },
         {
-            "name": "Explorar obras",
+            "name": "Explore artwork",
             "href": "#gallery",
+            "icon": "eye-show-svgrepo-com.svg",
+            "description": "Discover illustrations and creative ideas",
             "sticker": "lenn-sticker-gallery.png"
         }
     ]
