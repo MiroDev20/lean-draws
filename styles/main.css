@@ -151,7 +151,7 @@
     inline-size: 100%;
     block-size: 100%;
     object-fit: cover;
-    object-position: center;
+    object-position: center 15%;
   }
 
   .profile__content {
